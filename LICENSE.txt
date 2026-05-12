@@ -1,0 +1,28 @@
+END USER LICENSE AGREEMENT (EULA) FOR VRVISH SOFTWARE
+IMPORTANT – READ CAREFULLY: This End User License Agreement ("Agreement") is a legal agreement between you (either an individual or a single entity, hereinafter "Licensee") and Vrvish ("Licensor") for the Vrvish software product accompanying this Agreement, which includes computer software and may include associated media, printed materials, and "online" or electronic documentation (collectively, the "Software").
+
+By installing, copying, or otherwise using the Software, you agree to be bound by the terms of this Agreement. If you do not agree to the terms of this Agreement, do not install or use the Software.
+
+1. GRANT OF LICENSE
+Subject to the terms and conditions of this Agreement, Vrvish grants the Licensee a limited, non-exclusive, non-transferable, and revocable license to use the Software in machine-readable, object-code form only.
+
+This license is currently granted without charge for authorized partners (including WSP), but Vrvish reserves the right to introduce licensing fees, subscription tiers, or usage limits in the future with prior notice. All users, regardless of fee status, must possess a valid, authorized account or license key to operate the Software.
+
+2. DESCRIPTION OF OTHER RIGHTS AND LIMITATIONS
+Limitations on Reverse Engineering, Decompilation, and Disassembly: You may not reverse engineer, decompile, or disassemble the Software, except and only to the extent that such activity is expressly permitted by applicable law notwithstanding this limitation.
+Prohibition on Distribution and Modification: You may not distribute, rent, lease, lend, sell, redistribute, or sublicense the Software. You may not modify, adapt, translate, or create derivative works based upon the Software.
+Separation of Components: The Software is licensed as a single integrated product. Its component parts (including but not limited to the Vrvish C# Engine, Tauri Shell, and associated React platforms) may not be separated for use on more than one computer or utilized as standalone applications.
+3. INTELLECTUAL PROPERTY RIGHTS
+All title, including but not limited to copyrights, patents, trade secrets, and other intellectual property rights, in and to the Software and any copies thereof are owned by Vrvish. The Software is protected by copyright laws and international treaty provisions. Therefore, you must treat the Software like any other copyrighted material.
+
+4. DATA PRIVACY AND TELEMETRY
+The Software may collect anonymized telemetry and diagnostic data to ensure operational stability, security, and the equitable distribution of compute resources within the Vrvish network. No proprietary client data or documents processed locally by the Software will be transmitted to Vrvish without explicit configuration or consent.
+
+5. TERMINATION
+Without prejudice to any other rights, Vrvish may terminate this Agreement if you fail to comply with the terms and conditions herein. In such an event, you must destroy all copies of the Software and all of its component parts.
+
+6. DISCLAIMER OF WARRANTIES
+THE SOFTWARE IS PROVIDED "AS IS" AND "WITH ALL FAULTS," WITHOUT WARRANTY OF ANY KIND. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, VRVISH DISCLAIMS ALL WARRANTIES, EITHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL VRVISH BE LIABLE FOR ANY SPECIAL, INCIDENTAL, INDIRECT, OR CONSEQUENTIAL DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF BUSINESS PROFITS, BUSINESS INTERRUPTION, LOSS OF BUSINESS INFORMATION, OR ANY OTHER PECUNIARY LOSS) ARISING OUT OF THE USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF VRVISH HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
